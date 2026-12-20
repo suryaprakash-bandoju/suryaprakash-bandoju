@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Suryaprakash Bandoju 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2EA3F2&center=true&vCenter=true&width=600&lines=Cloud%2FDevOps+Engineer;AWS+%7C+Docker+%7C+Terraform+%7C+Jenkins+%7C+Linux;Open+to+Software+Engineering+Roles+too" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2EA3F2&center=true&vCenter=true&width=600&lines=Software+%26+Cloud%2FDevOps+Learner;Python+%2B+DSA;Linux+%2B+Docker+%2B+GitHub+Actions;Open+to+Entry-Level+Roles" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -12,19 +12,23 @@
   <a href="https://www.instagram.com/circuit2code/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
 </p>
 
-I'm an aspiring Cloud/DevOps Engineer from Hyderabad who builds projects end-to-end — writing the application, then containerizing, automating, and deploying it with real DevOps tooling. I'm equally comfortable open to Software Engineering roles, since my base is solid in Python and databases. Currently sharpening my hands-on skills across AWS, Docker, Jenkins, and Terraform while building and shipping real projects.
+I'm a 2026 B.Tech graduate from Hyderabad preparing for entry-level Software Engineering and Cloud/DevOps roles. I'm strengthening my Python programming and DSA foundations while practising Linux, shell scripting, Git/GitHub, Docker, GitHub Actions, AWS, and core subjects including OOP, OS, Computer Networks, and DBMS.
+
+I use AI tools to help scaffold parts of my learning projects, then study how the code and workflows behave. I'm working toward understanding, modifying, and implementing more independently.
 
 ### 🛠️ DevOps / Cloud
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,jenkins,terraform,aws,maven,npm,dotnet,nginx" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,githubactions,aws" />
 </p>
 
 ### 💻 Programming / Data
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres" />
+  <img src="https://skillicons.dev/icons?i=python,mysql" />
 </p>
+
+Currently learning: **DSA · OOP · OS · Computer Networks · DBMS**
 
 ---
 
