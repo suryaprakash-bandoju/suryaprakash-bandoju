@@ -12,7 +12,7 @@
   <a href="https://www.instagram.com/circuit2code/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
 </p>
 
-I'm a 2026 B.Tech graduate from Hyderabad preparing for entry-level Software Engineering and Cloud/DevOps roles. I'm strengthening my Python programming and DSA foundations while practising Linux, shell scripting, Git/GitHub, Docker, GitHub Actions, AWS, and core subjects including OOP, OS, Computer Networks, and DBMS.
+I'm a 2026 B.Tech graduate from Hyderabad preparing for entry-level Software Engineering and Cloud/DevOps roles. My skills include Python, Linux, shell scripting, Git/GitHub, Docker, GitHub Actions, and AWS. My computer-science foundations include OOP, Operating Systems, Computer Networks, and DBMS.
 
 I use AI tools to help scaffold parts of my learning projects, then study how the code and workflows behave. I'm working toward understanding, modifying, and implementing more independently.
 
@@ -28,7 +28,15 @@ I use AI tools to help scaffold parts of my learning projects, then study how th
   <img src="https://skillicons.dev/icons?i=python,mysql" />
 </p>
 
-Currently learning: **DSA · OOP · OS · Computer Networks · DBMS**
+### 📚 Core Computer Science
+
+<p align="left">
+  <img src="https://img.shields.io/badge/DSA-Data_Structures_%26_Algorithms-2EA3F2?style=flat-square" alt="Data Structures and Algorithms" />
+  <img src="https://img.shields.io/badge/OOP-Object--Oriented_Programming-7B68EE?style=flat-square" alt="Object-Oriented Programming" />
+  <img src="https://img.shields.io/badge/OS-Operating_Systems-20A464?style=flat-square" alt="Operating Systems" />
+  <img src="https://img.shields.io/badge/CN-Computer_Networks-EA8A25?style=flat-square" alt="Computer Networks" />
+  <img src="https://img.shields.io/badge/DBMS-Database_Management_Systems-C94C4C?style=flat-square" alt="Database Management Systems" />
+</p>
 
 ---
 
